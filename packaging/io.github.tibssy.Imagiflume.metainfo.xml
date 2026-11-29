@@ -69,6 +69,13 @@
   </keywords>
 
   <releases>
+    <release version="0.2.0-beta.5" date="2026-11-29">
+      <description>
+        <p>Report an Issue with sanitized diagnostics and prefilled GitHub
+          forms, plus working color, rotation and crop edits on pinned history
+          images while a generation or upscale runs.</p>
+      </description>
+    </release>
     <release version="0.2.0-beta.4" date="2026-11-26">
       <description>
         <p>Short, subject-aware prompt improvements with streamed output,

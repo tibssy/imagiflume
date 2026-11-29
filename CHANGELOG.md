@@ -3,7 +3,7 @@
 All notable changes to Imagiflume. Alpha builds are test releases; expect
 rough edges.
 
-## Unreleased
+## 0.2.0-beta.5 — 2026-11-29
 
 - **Editing during background jobs**: Adjust colors, rotate/flip and undo crop
   now work on a history image while a generation or upscale is running. A live

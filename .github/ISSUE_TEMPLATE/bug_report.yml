@@ -47,7 +47,7 @@ body:
         are sanitized, but review the text and remove anything you do not want
         to share.
       placeholder: |
-        Imagiflume 0.2.0-beta.4
+        Imagiflume 0.2.0-beta.5
         Channel: Flatpak
         GPU: ...
     validations:
